@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer className="w-full mt-8">
 
-      <div className="w-full h-[1.25px] sm:h-[1.25px] lg:h-[1.1px]
+      <div className="w-full h-[0.85px] sm:h-[1.25px] lg:h-[1.1px]
                   bg-gradient-to-r
                   from-transparent
                   via-[#212320]/50
