@@ -1,0 +1,233 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === Pretendard === */
+
+@font-face {
+    font-family: "Pretendard";
+    src: url("/fonts/Pretendard-Regular.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* === Organetto Regular === */
+
+@font-face {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Regular.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* === Organetto Ultra Bold === */
+
+@font-face {
+    font-family: "Organetto-Ultrabold";
+    src: url("/fonts/Organetto-Ultrabold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* === Organetto Ultra Bold Semi Extended === */
+
+@font-face {
+    font-family: "Organetto UltraBold SemiExt";
+    src: url("/fonts/Organetto-UltraBoldSemiExt.woff2") format("woff2");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* CLASSES FONTS */
+
+.organetto-100 {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Light.woff2") format("woff2");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+.organetto-200 {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Light.woff2") format("woff2");
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+.organetto-300 {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+.organetto-400 {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Light.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+.organetto-500 {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Light.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+.organetto-600 {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Light.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+.organetto-700 {
+    font-family: "Organetto";
+    src: url("/fonts/Organetto-Light.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+.organetto-ultrabold {
+    font-family: "Organetto-Ultrabold";
+    src: url("/fonts/Organetto-Ultrabold.woff2") format("woff2");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+.organetto-ultraboldsemiext {
+    font-family: "Organetto UltraBold SemiExt";
+    src: url("/fonts/Organetto-UltraBoldSemiExt.woff2") format("woff2");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ======
+Style Bootstrap Button
+====== */
+
+/* Style Button Basics */
+
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    line-height: 1;
+    color: #212529;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    cursor: pointer;
+    user-select: none;
+    background-color: transparent;
+    border: 1px solid transparent;
+    padding: 0.5rem 0.85rem;
+    font-size: 0.8rem;
+    border-radius: 0.375rem;
+    transition:
+        color 0.15s ease-in-out,
+        background-color 0.15s ease-in-out,
+        border-color 0.15s ease-in-out,
+        box-shadow 0.15s ease-in-out;
+}
+
+/* =====
+Btn-Outline-Primary
+===== */
+
+.btn-outline-primary {
+    color: #212320;
+    border-color: #212320;
+}
+
+.btn-outline-primary:hover {
+    color: #212320;
+    background-color: #eaebed;
+    border-color: #212320;
+}
+
+.btn-outline-primary:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+
+}
+
+.btn-outline-primary:active {
+    color: #212320;
+    font-weight: 500;
+    background-color: #eaebed;
+    border-color: #212320;
+}
+
+/* =========================
+   Dark Mode Button Styles
+   ========================= */
+
+.dark .btn-outline-primary {
+    color: #eaebed;
+    border-color: #eaebed;
+}
+
+.dark .btn-outline-primary:hover {
+    color: #212320;
+    background-color: #eaebed;
+    border-color: #eaebed;
+}
+
+.dark .btn-outline-primary:focus {
+    box-shadow: 0 0 0 0.25rem rgba(234, 235, 237, 0.25);
+}
+
+.dark .btn-outline-primary:active {
+    color: #212320;
+    font-weight: 500;
+    background-color: #eaebed;
+    border-color: #eaebed;
+}
+
+.dark .btn:focus,
+.dark .btn:focus-visible {
+    outline: none;
+    box-shadow: none;
+}
+
+/* Layer */
+
+@layer base {
+    body {
+        font-family: "Pretendard", sans-serif !important;
+    }
+
+    html {
+        scroll-behavior: smooth;
+        scrollbar-width: none !important;
+    }
+}
